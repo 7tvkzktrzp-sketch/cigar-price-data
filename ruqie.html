@@ -207,7 +207,36 @@ body.dark .tag.noncuban{background:#26351f;color:#a8cc96}
 .morebtn{width:100%;padding:13px 0;border-radius:12px;background:#fff;color:#555;font-size:14px;margin-bottom:10px;border:1px solid #eee}
 body.dark .morebtn{background:#1c1c1e;color:#ccc;border-color:#2c2c2e}
 .count-note{font-size:12px;color:#aaa;margin:0 0 10px}
+#ageGate{position:fixed;inset:0;z-index:9999;background:linear-gradient(160deg,#2a1a0e,#140d07 70%);color:#f5e6d2;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px 28px;text-align:center}
+#ageGate .ag-logo{font-size:44px;font-weight:800;letter-spacing:10px;margin-bottom:18px}
+#ageGate .ag-txt{font-size:16px;line-height:1.8;color:#e6d3b8;max-width:320px}
+#ageGate button{width:100%;max-width:320px;padding:15px;border-radius:14px;font-size:16px;font-weight:700;margin-top:16px}
+#ageGate .ag-yes{background:linear-gradient(90deg,#e8762c,#c33d1e);color:#fff}
+#ageGate .ag-no{background:rgba(255,255,255,.08);color:#f5e6d2;border:1px solid rgba(245,230,210,.35)}
 </style></head><body>
+<div id="ageGate" style="display:none">
+<div class="ag-logo">如茄</div>
+<div class="ag-txt" id="ageTxt">本应用含烟草相关资讯，仅限年满 18 周岁用户。吸烟有害健康。</div>
+<button class="ag-yes" id="ageYes">我已成年，进入</button>
+<button class="ag-no" id="ageNo">未成年，退出</button>
+</div>
+<script>
+(function(){
+  var KEY="ruqie_age_ok";
+  function ok(){ try{ return localStorage.getItem(KEY)==="1"; }catch(e){ return false; } }
+  if(ok()) return;
+  var g=document.getElementById("ageGate"); g.style.display="flex";
+  document.getElementById("ageYes").onclick=function(){
+    try{ localStorage.setItem(KEY,"1"); }catch(e){}
+    g.style.display="none";
+  };
+  document.getElementById("ageNo").onclick=function(){
+    document.getElementById("ageTxt").textContent="未满 18 周岁不能使用本应用。吸烟有害健康，请远离烟草。";
+    document.getElementById("ageYes").style.display="none";
+    document.getElementById("ageNo").style.display="none";
+  };
+})();
+</script>
 <div id="ptr">下拉刷新</div>
 <div id="app"></div>
 <nav class="tabbar" id="tabbar"></nav>
