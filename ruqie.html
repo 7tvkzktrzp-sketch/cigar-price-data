@@ -588,7 +588,7 @@ function quoteDetailHTML(m){
     rows.map(r=>{
       const cheap=best&&r===best&&r.stock==="in";
       return '<tr class="'+(cheap?"cheapest":"")+'"><td>'+esc(siteName[r.site]||r.site)+'</td>'+
-        '<td><a href="'+esc(r.url)+'">'+esc(r.pack_label)+' · '+esc(r.currency)+' '+r.price+' ↗</a></td>'+
+        '<td>'+esc(r.pack_label)+' · '+esc(r.currency)+' '+r.price+'</td>'+
         '<td class="per">'+(r.per_stick_cny?fmt(r.per_stick_cny)+"/支":"—")+'</td>'+
         '<td>'+(r.stock==="in"?"有货":'<span class="stock-out">缺货</span>')+'</td></tr>';
     }).join("")+"</table></div>";
@@ -659,11 +659,11 @@ function modelHTML(id){
         const cheap=best&&r===best&&r.stock==="in";
         return '<tr class="'+(cheap?"cheapest":"")+'"><td>'+esc(siteName[r.site]||r.site)+
           '<div class="'+(r.stock==="in"?"":"stock-out")+'">'+(r.stock==="in"?"有货":"缺货")+"</div></td>"+
-          '<td><a href="'+esc(r.url)+'">'+esc(r.pack_label)+" · "+esc(r.currency)+" "+r.price+"</a></td>"+
+          '<td>'+esc(r.pack_label)+" · "+esc(r.currency)+" "+r.price+"</td>"+
           "<td>"+fmt(r.price_cny)+'</td><td class="per">'+fmt(r.per_stick_cny)+"/支</td></tr>";
       }).join("")+"</table>";
   }else h+='<div class="empty">该型号暂无海外报价</div>';
-  h+='<div class="note">价格为各海外零售站公开标价，库存与价格随时变化，下单前请点开原站核对。人民币价按当日汇率换算（美元 '+DATA.rates.USD_CNY.toFixed(2)+' / 欧元 '+DATA.rates.EUR_CNY.toFixed(2)+'），不含运费与关税。吸烟有害健康，未成年人禁入。</div></div>';
+  h+='<div class="note">价格为各海外零售站公开标价，仅供行情参考，库存与价格随时变化。人民币价按当日汇率换算（美元 '+DATA.rates.USD_CNY.toFixed(2)+' / 欧元 '+DATA.rates.EUR_CNY.toFixed(2)+'），不含运费与关税。吸烟有害健康，未成年人禁入。</div></div>';
   return h;
 }
 
