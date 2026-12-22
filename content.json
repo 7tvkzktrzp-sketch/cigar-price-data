@@ -1,54 +1,12 @@
 {
-  "version": 1,
-  "updated_at": "2026-12-22 20:11",
+  "version": 2,
+  "updated_at": "2026-12-22 20:35",
   "site": {
     "app_name": "雪茄比价",
-    "notice": "欢迎来到雪茄社区。动态、百科和干货由版主统一发布，价格每天自动更新。",
+    "notice": "海外雪茄资讯每日更新：新闻与干货为中文摘要，点「阅读原文」看全文。价格每天自动更新。",
     "health": "雪茄文化交流、吸烟有害健康、未成年人禁入"
   },
-  "posts": [
-    {
-      "id": "seed1",
-      "author": "示例动态",
-      "badge": "示例",
-      "level": 1,
-      "time": "2026-12-22 15:11",
-      "text": "（示例）新到的一盒先放柜里醒一醒，恒温恒湿稳住再开抽。你们新茄一般醒多久？",
-      "image": "",
-      "model_id": "partagas-d4",
-      "likes": 3,
-      "comments": [
-        {
-          "author": "示例评论",
-          "text": "（示例）一般两到四周，状态稳了再抽。"
-        }
-      ]
-    },
-    {
-      "id": "seed2",
-      "author": "示例动态",
-      "badge": "示例",
-      "level": 1,
-      "time": "2026-12-21 18:11",
-      "text": "（示例）今晚配一杯威士忌慢慢抽，节奏放慢，前段的坚果香很明显。发帖时可以关联型号，下面会自动带出海外行情。",
-      "image": "",
-      "model_id": "padron-1964-diplomatico",
-      "likes": 5,
-      "comments": []
-    },
-    {
-      "id": "seed3",
-      "author": "示例动态",
-      "badge": "示例",
-      "level": 1,
-      "time": "2026-12-20 18:11",
-      "text": "（示例）这是本地社区的示例帖子，服务器开通后这里会变成大家的真实动态。现在你发的帖子只保存在这台手机上。",
-      "image": "",
-      "model_id": "",
-      "likes": 1,
-      "comments": []
-    }
-  ],
+  "posts": [],
   "baike_posts": [
     {
       "id": "mod1",
@@ -125,49 +83,151 @@
   ],
   "articles": [
     {
-      "title": "雪茄养护：温度和湿度稳住，比什么都重要",
-      "sub": "养护常识",
+      "id": "tip20261222-1",
+      "title": "古巴茄与新世界茄同柜：65/65 是折中，不是万能答案",
+      "sub": "养茄干货",
       "body": [
-        "雪茄保存的常见目标是温度约 18–21℃、相对湿度约 65%–72%。温度太高容易生烟草甲虫，湿度太低茄衣会干裂、抽起来辛辣，湿度太高则容易发霉、燃烧不畅。",
-        "冬天室内开暖气后空气特别干燥，木质保湿盒的密封往往顶不住，湿度掉得很快。密封好的电子恒温恒湿柜在这段时间优势明显；用保湿盒的话，记得勤看湿度计、及时补水。",
-        "湿度计建议用电子式的，并定期校准。数值稳不稳，比数值本身精确到个位数更重要。"
-      ]
+        "古巴茄和新世界茄能不能同柜、统一用65%湿度与65华氏度，是论坛里争论很多的话题。多位老玩家认为65/65是稳妥折中，但古巴茄往往在62%至63%时抽吸更顺、燃烧更稳，部分新世界茄则偏好稍高湿度。散支混放时，气味较冲的非古可能沾染古巴茄，整盒存放影响较小。建议先校准湿度计，给茄子60至90天适应期，再用熟悉的茄子试抽对比，不要频繁改参数。"
+      ],
+      "source": "Friends of Habanos (FOH) 论坛热帖",
+      "date": "2026-08-29",
+      "url": "https://www.fohcigars.com/forum/topic/166554-can-i-store-new-world-and-cuban-cigars-together-at-6565/"
     },
     {
-      "title": "新茄到手别急着抽：醒茄是怎么回事",
-      "sub": "养护常识",
+      "id": "tip20261222-2",
+      "title": "白色粉末别急着当茄霜：多数白斑其实是霉",
+      "sub": "养茄干货",
       "body": [
-        "雪茄在运输途中会经历温度和湿度的剧烈变化，到手时状态往往不稳定，常见表现是氨味重、燃烧歪、风味发闷。",
-        "把新茄放进稳定的养护环境静置两到四周，让它慢慢回到目标湿度，这个过程就叫醒茄。整盒未开封的可以连盒放，散支的去掉玻璃纸通风会更快一些，各有取舍。",
-        "醒好之后再抽，燃烧和风味都会顺很多。急着尝鲜可以先抽一支做对照，剩下的继续养。"
-      ]
+        "茄身出现白色粉末，不一定是陈化形成的茄霜。真茄霜通常平整、干燥、分布均匀，只在茄衣表面，轻刷即可去掉且无霉味；霉菌则多呈绒毛状、斑块状，可能带蓝绿或黑色，并出现在茄脚、接缝、雪松木或加湿器上，闻起来潮霉。文章引用论坛送检案例提醒，多数被当成茄霜的白斑其实是霉。拿不准就按霉处理：隔离整盒、丢弃受霉茄、清洁并重新醒盒，日常把湿度控制在65%至70%，只用蒸馏水并定期检查。"
+      ],
+      "source": "Cohiba Shop 雪茄博客（引用 Friends of Habanos 送检讨论）",
+      "date": "2026-11-30",
+      "url": "https://cohibashop.com/cigar-mold-vs-plume/"
     },
     {
-      "title": "剪切和点火：新手最容易翻车的两个动作",
-      "sub": "品吸入门",
+      "id": "tip20261222-3",
+      "title": "抽吸发紧、燃烧歪斜？试试干盒醒茄 24-48 小时",
+      "sub": "养茄干货",
       "body": [
-        "剪切位置在茄帽的肩线以上，剪掉一小片即可，剪太深容易散头。用双刃剪或 V 剪都可以，动作要干脆，别来回锯。",
-        "点火时先把茄脚在火焰上方慢慢烘烤一圈，让茄脚均匀受热，再边抽边点。火焰不要直接长时间烧茄衣，容易烤出焦苦味。",
-        "抽吸节奏放慢，大约一分钟一口。抽太急温度过高，风味会变苦变辣，好茄子也抽不出好味道。"
-      ]
+        "如果茄子摸起来发软、抽吸发紧、燃烧歪斜或频繁熄火，可能不是配方问题，而是湿度偏高。干盒醒茄是把茄子提前放进无加湿的空雪松木盒中静置24至48小时，让多余水分缓慢散掉，目标是从65%至70%的存放湿度降到更适合抽吸的状态。粗环径或特别潮湿的茄子可适当延长，但不要放太久，否则茄衣会干裂、燃烧过快。判断标准是手感略变结实、轻捏仍有弹性，而不是变硬。"
+      ],
+      "source": "After Action Cigars 养护博客",
+      "date": "2026-12-17",
+      "url": "https://afteractioncigars.com/blogs/cigar-storage-101/what-is-dry-boxing-a-cigar"
     },
     {
-      "title": "旅行带雪茄：两三支就够了",
-      "sub": "出行贴士",
+      "id": "tip20261222-4",
+      "title": "旅行带茄：硬壳防压优先，短途别过度加湿",
+      "sub": "养茄干货",
       "body": [
-        "出门旅行带两三支就够了，没必要整盒带。旅行保湿盒只是应急用，一般能撑三到五天，出发前一晚先把空盒预加湿。",
-        "盒子不要塞太满，也别频繁打开，每开一次湿度就掉一截。雪茄随身带上飞机，不要托运，货舱的温度和气压对雪茄都不友好。",
-        "到了目的地如果住得久，把雪茄转移到更稳定的环境里；短途的话，旅行盒加一片保湿包基本够用。"
-      ]
+        "旅行带茄先按行程选盒：短途两三支即可，周末出行五到十支硬壳盒更实用。硬壳、密封圈和泡沫或雪松托盘能防压防潮，皮套好看但抗压较弱。只出去一天一夜，密封盒里通常不必再加湿；多日行程可放一包65%左右的双向保湿包，但不要直接贴着茄衣。盒子不要留在暴晒的车内或后备箱，乘机尽量随身携带，剪刀和火机与茄子分开放，避免碰撞损伤。"
+      ],
+      "source": "Smoke Dogg Cigars 博客",
+      "date": "2026-12",
+      "url": "https://www.smoke-dogg.com/blogs/news/how-to-choose-travel-humidor-for-cigars"
     },
     {
-      "title": "看懂海外报价：单支价、整包价和库存",
-      "sub": "比价说明",
+      "id": "tip20261222-5",
+      "title": "干茄回湿要慢：先 65% 四周，再逐步升湿",
+      "sub": "养茄干货",
       "body": [
-        "本应用的价格来自海外零售站的公开标价，每天更新一次，人民币价按当日汇率换算，不含运费和关税，所以它适合横向比价，不等于到手价。",
-        "看价格时优先看单支价，再看整包规格。有些站点的低价是缺货价或破损盒特价，下单前一定要点开原站核对库存和规格。",
-        "同一型号不同站点价差不小是常态，古巴茄尤其明显。把几个常用型号收藏起来，价格波动时心里就有数了。"
-      ]
+        "干掉的雪茄不能靠湿毛巾、蒸汽或直接塞进高湿柜快速救回，水分进得太快会让茄芯膨胀、茄衣开裂。更稳妥的是分阶段回湿：先密封在容器里配65%保湿包约四周，待手感恢复弹性、滚动时不再沙沙作响，再转到69%或日常存放湿度继续静置数周。每周只检查一次并轮换位置，记录开始日期。回湿能恢复抽吸和燃烧，但长期干透流失的香气与油脂未必完全回来。"
+      ],
+      "source": "Cigarista 养护指南",
+      "date": "2026-11-01",
+      "url": "https://cigarista.app/guides/how-to-rehydrate-cigars"
+    }
+  ],
+  "news": [
+    {
+      "id": "news20261222-1",
+      "title": "CA 2026 年度雪茄揭晓：La Aroma de Cuba Mi Amor Churchill 以 97 分登顶",
+      "summary": "Cigar Aficionado 12月17日公布2026年度第1名，Ashton旗下、由My Father在尼加拉瓜生产的La Aroma de Cuba Mi Amor Churchill获得97分。这支7×50雪茄采用墨西哥San Andrés茄衣与尼加拉瓜烟叶，定价仅10.50美元；完整Top 25已于12月18日公布完毕，第2、3名分别为Juan Lopez Selección No. 1与Plasencia Alma del Cielo Celeste，均为96分。",
+      "source": "Cigar Aficionado",
+      "date": "2026-12-17",
+      "url": "https://www.cigaraficionado.com/top25cigar/la-aroma-de-cuba-mi-amor-churchill-2026",
+      "image": ""
+    },
+    {
+      "id": "news20261222-2",
+      "title": "Vegueros 30周年纪念款哈瓦那首发：品牌史上最粗，限量1万罐",
+      "summary": "Habanos S.A.于12月18日在哈瓦那为Vegueros品牌30周年举办150人活动，并首发Especiales 30 Aniversario。该款采用与Romeo y Julieta Wide Churchill相同的Montesco规格，尺寸为5 1/8×55，是Vegueros史上最粗的雪茄；30支装铁罐限量10,000罐，建议零售价每罐576美元、单支19.20美元，全球上市时间尚未公布。",
+      "source": "Cigar Aficionado",
+      "date": "2026-12-21",
+      "url": "https://www.cigaraficionado.com/article/vegueros-30th-anniversary-cigar-premieres-in-havana",
+      "image": ""
+    },
+    {
+      "id": "news20261222-3",
+      "title": "2027年哈瓦那雪茄节悬了：距惯例档期不足65天，Habanos仍不确认",
+      "summary": "Halfwheel 12月21日报道，Festival del Habano惯例在2月最后一周于哈瓦那举行，但距2027年档期不足65天，Habanos S.A.仍未开放注册。针对法媒“2027年2月不会举办”的报道，Habanos回应称当前条件尚不足以确认举办，并称该报道不完全准确；2026年雪茄节此前已先延期、后取消。",
+      "source": "Halfwheel",
+      "date": "2026-12-21",
+      "url": "https://halfwheel.com/two-months-out-habanos-wont-say-if-festival-del-habano-xxvii-will-happen/",
+      "image": ""
+    },
+    {
+      "id": "news20261222-4",
+      "title": "Cohiba大使Sean Williams将离开STG，任职近十年",
+      "summary": "斯堪的纳维亚烟草集团STG宣布，旗下非古巴Cohiba及国际市场Silencio品牌大使Sean Williams将于2027年1月8日离职，结束近十年任期。Williams于2017年5月加入，此前创办尼加拉瓜品牌El Primer Mundo；Halfwheel注意到近期有公司申请“S. Williams Ltd”雪茄相关商标，但其下一步计划尚未公布。",
+      "source": "Halfwheel",
+      "date": "2026-12-18",
+      "url": "https://halfwheel.com/sean-williams-cohiba-ambassador-leaving-stg/",
+      "image": ""
+    },
+    {
+      "id": "news20261222-5",
+      "title": "“超级厄尔尼诺”重创厄瓜多尔茄衣：种植者估计减产50%至70%",
+      "summary": "法媒L’Amateur de Cigare 12月17日实地报道称，厄瓜多尔2026年茄衣收成遭异常降雨重创，种植者估计全国损失达50%至70%。洛斯里奥斯省Quevedo一带部分农场今年降雨达4,000毫米，远高于2025年的1,750毫米，Connecticut、Sumatra与Habano三种茄衣均受损；大厂库存较深，但中小厂商已感受到供应收紧。",
+      "source": "The Cigar Dispatch（引述 L'Amateur de Cigare）",
+      "date": "2026-12-19",
+      "url": "https://thecigardispatch.com/article/NMETZ2l_69V6VdfR2CJ7eiaGBeP1oPphKKrUZKtBze4",
+      "image": ""
+    },
+    {
+      "id": "news20261222-6",
+      "title": "Davidoff美国公司换帅：Davide Moro出任总经理兼总裁",
+      "summary": "Cigar Aficionado 12月17日报道，Davide Moro已出任Davidoff of Geneva USA总经理兼总裁，并于12月7日正式上任，接替9月离职的Emanuele Uccellini。Moro拥有约30年高管经验，最近担任大型雪茄零售商JR Cigars首席执行官，此前还曾任Nespresso USA首席营销官，并在雀巢担任多个职位。",
+      "source": "Cigar Aficionado",
+      "date": "2026-12-17",
+      "url": "https://www.cigaraficionado.com/article/davide-moro-named-new-president-of-davidoff-of-geneva-usa",
+      "image": ""
+    },
+    {
+      "id": "news20261222-7",
+      "title": "Principle Time to Burn: Codex定档元旦首尔首发，每支带真古董表盘",
+      "summary": "Principle Cigars宣布限量款Time to Burn: Codex将于2027年1月1日零点在韩国首尔Oscuro Cave首发。这是该系列第三作，6 1/2×52 Toro由多米尼加Casa Carrillo生产，采用厄瓜多尔Habano茄衣；每支雪茄标上都嵌有真实旧表盘，年代多为20世纪60至70年代。限量1,000盒、每盒10支，单支25美元。",
+      "source": "Halfwheel",
+      "date": "2026-12-21",
+      "url": "https://halfwheel.com/priinciple-cigars-ringing-in-2027-with-time-to-burn-codex/492808/",
+      "image": ""
+    },
+    {
+      "id": "news20261222-8",
+      "title": "Boveda宣布2027年涨价：60克保湿包小幅上调",
+      "summary": "Halfwheel 12月17日报道，保湿包品牌Boveda将从2027年1月1日起上调标准60克保湿包价格，单包由5.25美元涨至5.35美元，12包与20包装分别涨至61.49美元和96.99美元，涨幅约1.9%至3.2%。小规格便携包与320克大包不在此次调价范围内，报道同时指出更多雪茄公司预计在2027年初调价。",
+      "source": "Halfwheel",
+      "date": "2026-12-17",
+      "url": "https://halfwheel.com/boveda-increasing-some-prices-for-2027/492527/",
+      "image": ""
+    },
+    {
+      "id": "news20261222-9",
+      "title": "Aganorsa将把活动用单叶Fumas上架零售，10支装19.99美元",
+      "summary": "Aganorsa Leaf宣布，原本只在品牌活动中用于品鉴单种烟叶的Fumas将于2027年第一季度正式零售。产品分为Jalapa产Corojo 99与Estelí产Criollo 98两款，均为4 1/2×32手工粗卷、无茄衣与茄帽，10支装售价19.99美元。消费者可借此直接比较两种尼加拉瓜核心烟叶的风味差异，每支可抽约15至20分钟。",
+      "source": "Halfwheel",
+      "date": "2026-12-15",
+      "url": "https://halfwheel.com/aganorsa-leaf-fumas-coming-in-q1-2027/492399/",
+      "image": ""
+    },
+    {
+      "id": "news20261222-10",
+      "title": "Sinistro No Entiendo双配方到店：Corojo与Maduro各限量250盒",
+      "summary": "Sinistro在2026年PCA展会发布的No Entiendo已开始抵达零售店。该系列包含墨西哥San Andrés Maduro茄衣与多米尼加Corojo茄衣两种配方，均为6×56 Toro Gordo，由多米尼加Tabacalera El Artista生产。每种配方官方产量为250盒、每盒9支，整盒售价约116美元，折合单支12.89美元；品牌核心线Mr. Black Gold近期也已发货。",
+      "source": "Halfwheel",
+      "date": "2026-12-19",
+      "url": "https://halfwheel.com/sinistros-no-entiendo-arriving-at-stores/",
+      "image": ""
     }
   ]
 }
