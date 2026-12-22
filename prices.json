@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22 21:30 (Asia/Shanghai)",
+ "fetched_at": "2026-12-22 21:33 (Asia/Shanghai)",
  "rates": {
   "USD_CNY": 6.71205,
   "EUR_CNY": 7.181489613024163,
@@ -11514,30 +11514,6 @@
      "per_stick_cny": 94.64
     },
     {
-     "name": "Davidoff 702 Series Signature 2000",
-     "price": 395.0,
-     "currency": "USD",
-     "pack_count": 25,
-     "pack_label": "整盒25支",
-     "stock": "in",
-     "url": "https://cigarbus.com/davidoff-702-series-signature-2000-p11342.html",
-     "site": "bus",
-     "price_cny": 2651.26,
-     "per_stick_cny": 106.05
-    },
-    {
-     "name": "Davidoff 702 Series Signature 2000",
-     "price": 15.8,
-     "currency": "USD",
-     "pack_count": 1,
-     "pack_label": "单支",
-     "stock": "in",
-     "url": "https://cigarbus.com/davidoff-702-series-signature-2000-p11342.html",
-     "site": "bus",
-     "price_cny": 106.05,
-     "per_stick_cny": 106.05
-    },
-    {
      "name": "DAVIDOFF SIGNATURE 2000 TUBOS 20s 大卫杜夫 署名 2000 铝管 4支/盒 X 5盒",
      "price": 315.0,
      "currency": "EUR",
@@ -12122,54 +12098,6 @@
      "per_stick_cny": 48.33
     },
     {
-     "name": "Flor de las Antillas By My Father Toro Gordo",
-     "price": 36.4,
-     "currency": "USD",
-     "pack_count": 5,
-     "pack_label": "5支装",
-     "stock": "in",
-     "url": "https://cigarbus.com/flor-de-las-antillas-by-my-father-toro-gordo-p13130.html",
-     "site": "bus",
-     "price_cny": 244.32,
-     "per_stick_cny": 48.86
-    },
-    {
-     "name": "Flor de las Antillas By My Father Toro Gordo",
-     "price": 7.28,
-     "currency": "USD",
-     "pack_count": 1,
-     "pack_label": "单支",
-     "stock": "in",
-     "url": "https://cigarbus.com/flor-de-las-antillas-by-my-father-toro-gordo-p13130.html",
-     "site": "bus",
-     "price_cny": 48.86,
-     "per_stick_cny": 48.86
-    },
-    {
-     "name": "Flor de las Antillas By My Father Toro Grande",
-     "price": 38.4,
-     "currency": "USD",
-     "pack_count": 5,
-     "pack_label": "5支装",
-     "stock": "in",
-     "url": "https://cigarbus.com/flor-de-las-antillas-by-my-father-toro-grande-p13131.html",
-     "site": "bus",
-     "price_cny": 257.74,
-     "per_stick_cny": 51.55
-    },
-    {
-     "name": "Flor de las Antillas By My Father Toro Grande",
-     "price": 7.68,
-     "currency": "USD",
-     "pack_count": 1,
-     "pack_label": "单支",
-     "stock": "in",
-     "url": "https://cigarbus.com/flor-de-las-antillas-by-my-father-toro-grande-p13131.html",
-     "site": "bus",
-     "price_cny": 51.55,
-     "per_stick_cny": 51.55
-    },
-    {
      "name": "MY FATHER FLOR DE LAS ANTILLAS TORO 20S 我的父亲 安德烈斯之花 托罗 20支/盒",
      "price": 143.8,
      "currency": "EUR",
@@ -12216,78 +12144,6 @@
      "site": "atlantic",
      "price_cny": 160.89,
      "per_stick_cny": 53.63
-    },
-    {
-     "name": "Flor de las Antillas By My Father Toro Gordo",
-     "price": 172.8,
-     "currency": "USD",
-     "pack_count": 20,
-     "pack_label": "整盒20支",
-     "stock": "in",
-     "url": "https://cigarbus.com/flor-de-las-antillas-by-my-father-toro-gordo-p13130.html",
-     "site": "bus",
-     "price_cny": 1159.84,
-     "per_stick_cny": 57.99
-    },
-    {
-     "name": "Flor de las Antillas By My Father Toro Grande",
-     "price": 179.2,
-     "currency": "USD",
-     "pack_count": 20,
-     "pack_label": "整盒20支",
-     "stock": "in",
-     "url": "https://cigarbus.com/flor-de-las-antillas-by-my-father-toro-grande-p13131.html",
-     "site": "bus",
-     "price_cny": 1202.8,
-     "per_stick_cny": 60.14
-    },
-    {
-     "name": "Flor de las Antillas By My Father Toro Gordo",
-     "price": 9.52,
-     "currency": "USD",
-     "pack_count": 1,
-     "pack_label": "单支",
-     "stock": "in",
-     "url": "https://atlanticcigar.com/flor-de-las-antillas-by-my-father-toro-gordo/",
-     "site": "atlantic",
-     "price_cny": 63.9,
-     "per_stick_cny": 63.9
-    },
-    {
-     "name": "Flor de las Antillas By My Father Toro Gordo",
-     "price": 190.4,
-     "currency": "USD",
-     "pack_count": 20,
-     "pack_label": "整盒20支",
-     "stock": "in",
-     "url": "https://atlanticcigar.com/flor-de-las-antillas-by-my-father-toro-gordo/",
-     "site": "atlantic",
-     "price_cny": 1277.97,
-     "per_stick_cny": 63.9
-    },
-    {
-     "name": "Flor de las Antillas By My Father Toro Grande",
-     "price": 9.86,
-     "currency": "USD",
-     "pack_count": 1,
-     "pack_label": "单支",
-     "stock": "in",
-     "url": "https://atlanticcigar.com/flor-de-las-antillas-by-my-father-toro-grande/",
-     "site": "atlantic",
-     "price_cny": 66.18,
-     "per_stick_cny": 66.18
-    },
-    {
-     "name": "Flor de las Antillas By My Father Toro Grande",
-     "price": 197.2,
-     "currency": "USD",
-     "pack_count": 20,
-     "pack_label": "整盒20支",
-     "stock": "in",
-     "url": "https://atlanticcigar.com/flor-de-las-antillas-by-my-father-toro-grande/",
-     "site": "atlantic",
-     "price_cny": 1323.62,
-     "per_stick_cny": 66.18
     }
    ],
    "site_status": {
@@ -12306,30 +12162,6 @@
    "en": "My Father The Judge Toro",
    "origin": "非古",
    "rows": [
-    {
-     "name": "My Father The Judge Toro Fino Box-Pressed",
-     "price": 46.8,
-     "currency": "USD",
-     "pack_count": 5,
-     "pack_label": "5支装",
-     "stock": "in",
-     "url": "https://cigarbus.com/my-father-the-judge-toro-fino-box-pressed-p13750.html",
-     "site": "bus",
-     "price_cny": 314.12,
-     "per_stick_cny": 62.82
-    },
-    {
-     "name": "My Father The Judge Toro Fino Box-Pressed",
-     "price": 9.36,
-     "currency": "USD",
-     "pack_count": 1,
-     "pack_label": "单支",
-     "stock": "in",
-     "url": "https://cigarbus.com/my-father-the-judge-toro-fino-box-pressed-p13750.html",
-     "site": "bus",
-     "price_cny": 62.82,
-     "per_stick_cny": 62.82
-    },
     {
      "name": "My Father The Judge Toro Box-Pressed",
      "price": 48.4,
@@ -12353,18 +12185,6 @@
      "site": "bus",
      "price_cny": 64.97,
      "per_stick_cny": 64.97
-    },
-    {
-     "name": "My Father The Judge Toro Fino Box-Pressed",
-     "price": 231.84,
-     "currency": "USD",
-     "pack_count": 23,
-     "pack_label": "整盒23支",
-     "stock": "in",
-     "url": "https://cigarbus.com/my-father-the-judge-toro-fino-box-pressed-p13750.html",
-     "site": "bus",
-     "price_cny": 1556.12,
-     "per_stick_cny": 67.66
     },
     {
      "name": "My Father The Judge Toro Box Pressed - Box of 23",
@@ -12403,18 +12223,6 @@
      "per_stick_cny": 70.47
     },
     {
-     "name": "My Father The Judge Toro Fino Box-Pressed",
-     "price": 219.3,
-     "currency": "USD",
-     "pack_count": 20,
-     "pack_label": "整盒20支",
-     "stock": "in",
-     "url": "https://atlanticcigar.com/my-father-the-judge-toro-fino-box-pressed/",
-     "site": "atlantic",
-     "price_cny": 1471.95,
-     "per_stick_cny": 73.6
-    },
-    {
      "name": "My Father The Judge Toro Box-Pressed",
      "price": 226.1,
      "currency": "USD",
@@ -12425,18 +12233,6 @@
      "site": "atlantic",
      "price_cny": 1517.59,
      "per_stick_cny": 75.88
-    },
-    {
-     "name": "My Father The Judge Toro Fino Box-Pressed",
-     "price": 11.61,
-     "currency": "USD",
-     "pack_count": 1,
-     "pack_label": "单支",
-     "stock": "in",
-     "url": "https://atlanticcigar.com/my-father-the-judge-toro-fino-box-pressed/",
-     "site": "atlantic",
-     "price_cny": 77.93,
-     "per_stick_cny": 77.93
     },
     {
      "name": "My Father The Judge Toro Box-Pressed",
@@ -13974,18 +13770,6 @@
      "per_stick_cny": 74.16
     },
     {
-     "name": "Don Pepin Garcia Blue Label Toro Grande Box Pressed",
-     "price": 229.6,
-     "currency": "USD",
-     "pack_count": 20,
-     "pack_label": "整盒20支",
-     "stock": "in",
-     "url": "https://atlanticcigar.com/don-pepin-garcia-blue-label-toro-grande-box-pressed/",
-     "site": "atlantic",
-     "price_cny": 1541.09,
-     "per_stick_cny": 77.05
-    },
-    {
      "name": "Don Pepin Garcia Blue Label Toro Gordo",
      "price": 11.7,
      "currency": "USD",
@@ -13996,18 +13780,6 @@
      "site": "atlantic",
      "price_cny": 78.53,
      "per_stick_cny": 78.53
-    },
-    {
-     "name": "Don Pepin Garcia Blue Label Toro Grande Box Pressed",
-     "price": 12.6,
-     "currency": "USD",
-     "pack_count": 1,
-     "pack_label": "单支",
-     "stock": "in",
-     "url": "https://atlanticcigar.com/don-pepin-garcia-blue-label-toro-grande-box-pressed/",
-     "site": "atlantic",
-     "price_cny": 84.57,
-     "per_stick_cny": 84.57
     },
     {
      "name": "Don Pepin Garcia Blue Original Toro Gordo - Single",
@@ -14192,5 +13964,5 @@
    }
   }
  ],
- "total_priced_rows": 767
+ "total_priced_rows": 748
 }
