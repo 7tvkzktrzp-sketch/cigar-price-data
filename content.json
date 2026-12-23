@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated_at": "2026-12-22 20:46",
+ "updated_at": "2026-12-23 08:30",
  "site": {
   "app_name": "如茄",
   "notice": "海外雪茄资讯每日更新：点开新闻和干货可读中文全文，详情页左下角可查看原文。价格每天自动更新。",
@@ -83,211 +83,216 @@
  ],
  "articles": [
   {
-   "id": "tip20261222-1",
-   "title": "古巴茄与新世界茄同柜：65/65 是折中，不是万能答案",
+   "id": "tip20261223-1",
+   "title": "冬天雪茄盒湿度往下掉，先别急着加水",
    "sub": "养茄干货",
    "body": [
-    "古巴茄和新世界茄能不能同柜、统一用65%湿度与65华氏度，是论坛里争论很多的话题。多位老玩家认为65/65是稳妥折中，但古巴茄往往在62%至63%时抽吸更顺、燃烧更稳，部分新世界茄则偏好稍高湿度。",
-    "散支混放时，气味较冲的非古可能沾染古巴茄，整盒存放影响较小。建议先校准湿度计，给茄子60至90天适应期，再用熟悉的茄子试抽对比，不要频繁改参数。"
+    "冬天供暖一开，室内空气湿度常掉到15%到30%，干燥的房间会透过盒盖缝隙与木壁，持续把雪茄盒里的水分往外抽，西班牙雪松内衬也会先失水、再反过来从雪茄与保湿包里抢水。所以冬天读数从68%慢慢滑到58%，多半不是盒子坏了，而是环境变了。",
+    "排查顺序建议这样：先校准湿度计，确认读数是真的；再看保湿包，捏起来发硬发脆就该换，冬天消耗明显更快；然后查密封，用一张纸币夹在盒盖不同位置抽拉，没阻力说明漏气；最后看摆放，远离暖气、壁炉与阳光直射的窗台，放在温度最稳定的内墙边。",
+    "补救上，冬天可以临时升一档保湿包（比如65%换69%）或增加包的数量，春天再换回来。目标不用变，65%到70%之间稳住即可；稳在68%比在60%与75%之间来回跳要好得多。开盖也尽量少而短，每次开盖都在跟干空气交换。"
    ],
-   "source": "Friends of Habanos (FOH) 论坛热帖",
-   "date": "2026-08-29",
-   "url": "https://www.fohcigars.com/forum/topic/166554-can-i-store-new-world-and-cuban-cigars-together-at-6565/",
-   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261222-tip-01.svg"
+   "source": "JR Cigars 博客",
+   "date": "2026-12-15",
+   "url": "https://www.jrcigars.com/blending-room/jr-university-everything-cigars-guides/humidor-losing-humidity-in-winter-how-to-keep-it-at-65-70-when-the-heat-is-on/",
+   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261223-tip-01.svg"
   },
   {
-   "id": "tip20261222-2",
-   "title": "白色粉末别急着当茄霜：多数白斑其实是霉",
+   "id": "tip20261223-2",
+   "title": "玻璃纸脱不脱？多数人留着更好",
    "sub": "养茄干货",
    "body": [
-    "茄身出现白色粉末，不一定是陈化形成的茄霜。真茄霜通常平整、干燥、分布均匀，只在茄衣表面，轻刷即可去掉且无霉味；霉菌则多呈绒毛状、斑块状，可能带蓝绿或黑色，并出现在茄脚、接缝、雪松木或加湿器上，闻起来潮霉。",
-    "文章引用论坛送检案例提醒，多数被当成茄霜的白斑其实是霉。拿不准就按霉处理：隔离整盒、丢弃受霉茄、清洁并重新醒盒，日常把湿度控制在65%至70%，只用蒸馏水并定期检查。"
+    "雪茄外面的玻璃纸不是塑料，而是植物纤维做的半透膜，水汽与空气能缓慢通过，雪茄在里面照样能保湿、能陈化，只是速度慢一点。它最大的作用是保护：防茄衣被托盘摩擦磕碰、防不同品牌之间串味、湿度波动时起缓冲，万一某支生虫发霉，也能把问题隔离在单支内。",
+    "所以混合存放、半年内会抽完、经常开盖或要带出门的雪茄，玻璃纸留着更省心。真正适合脱掉的是整盒同款、打算陈化一年以上的：脱掉后与雪松木接触更充分，陈化与融合略快，但前提是盒子环境稳定、很少翻动。",
+    "还有个小乐趣：玻璃纸放久了会被烟叶油脂慢慢染成金黄色，是陈化年头的直观证据。结论很简单——没有标准答案，按用途选；拿不准就留着，抽之前再脱。"
    ],
-   "source": "Cohiba Shop 雪茄博客（引用 Friends of Habanos 送检讨论）",
-   "date": "2026-11-30",
-   "url": "https://cohibashop.com/cigar-mold-vs-plume/",
-   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261222-tip-02.svg"
+   "source": "MataOuro 博客",
+   "date": "2026-12-02",
+   "url": "https://www.mataouro.com/en/blog/cellophane-on-or-off-in-humidor-guide",
+   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261223-tip-02.svg"
   },
   {
-   "id": "tip20261222-3",
-   "title": "抽吸发紧、燃烧歪斜？试试干盒醒茄 24-48 小时",
+   "id": "tip20261223-3",
+   "title": "发现烟草甲虫孔，先隔离再冷冻",
    "sub": "养茄干货",
    "body": [
-    "如果茄子摸起来发软、抽吸发紧、燃烧歪斜或频繁熄火，可能不是配方问题，而是湿度偏高。干盒醒茄是把茄子提前放进无加湿的空雪松木盒中静置24至48小时，让多余水分缓慢散掉，目标是从65%至70%的存放湿度降到更适合抽吸的状态。",
-    "粗环径或特别潮湿的茄子可适当延长，但不要放太久，否则茄衣会干裂、燃烧过快。判断标准是手感略变结实、轻捏仍有弹性，而不是变硬。"
+    "烟草甲虫的典型痕迹是茄衣上1到2毫米的正圆形小孔，或盒底、茄脚处细细的烟末粉。发现后第一步不是处理整盒，而是把有孔的雪茄单独密封隔离——被蛀穿的救不回来，直接丢弃；然后把盒里所有雪茄逐支在灯下检查，盒子清空清理。",
+    "其余雪茄用阶梯冷冻法：密封袋排气后先冷藏24小时，再进零下18摄氏度左右的冷冻室至少72小时（冰箱不够冷就延长到五六天），取出后回冷藏24小时，再密封放到室温才开袋。阶梯升降温是为防茄衣受冲击开裂，开袋太早还会让水汽凝结在茄衣上。",
+    "预防比治疗重要：新到的雪茄先隔离观察两周再入主盒；存放温度尽量压在21摄氏度以下，甲虫卵在持续高温高湿下才容易孵化；湿度别长期超过70%。每月翻一遍盒子、看看盒底有没有粉末，是成本最低的保险。"
    ],
-   "source": "After Action Cigars 养护博客",
-   "date": "2026-12-17",
-   "url": "https://afteractioncigars.com/blogs/cigar-storage-101/what-is-dry-boxing-a-cigar",
-   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261222-tip-03.svg"
+   "source": "Montclar Cigar 博客",
+   "date": "2026-12-02",
+   "url": "https://montclarcigar.com/journal/cigar-beetle",
+   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261223-tip-03.svg"
   },
   {
-   "id": "tip20261222-4",
-   "title": "旅行带茄：硬壳防压优先，短途别过度加湿",
+   "id": "tip20261223-4",
+   "title": "新雪茄盒先“养盒”，别直接塞茄",
    "sub": "养茄干货",
    "body": [
-    "旅行带茄先按行程选盒：短途两三支即可，周末出行五到十支硬壳盒更实用。硬壳、密封圈和泡沫或雪松托盘能防压防潮，皮套好看但抗压较弱。",
-    "只出去一天一夜，密封盒里通常不必再加湿；多日行程可放一包65%左右的双向保湿包，但不要直接贴着茄衣。盒子不要留在暴晒的车内或后备箱，乘机尽量随身携带，剪刀和火机与茄子分开放，避免碰撞损伤。"
+    "新木盒的西班牙雪松内衬出厂时是干的，直接把雪茄放进去，木头会先从雪茄身上抢水，几天内茄衣就可能发干开裂，湿度也稳不住。养盒的本质，就是先让雪松喝饱水、达到平衡，再让它反过来帮雪茄稳湿。",
+    "省心的做法是用84%养盒保湿包：空盒放包、关盖14天别开，之后换上正常湿度的包再放茄。快一点的方法是盒内放一小碟蒸馏水或拧干的湿海绵（垫着别直接碰木头），每天检查，几天到一周后撤掉水源，看读数能在65%到72%稳住一两天，就说明养好了。",
+    "两个禁忌：一是别用自来水，矿物质会堵加湿器、氯味会进雪松；二是别拿湿布猛擦内衬或直接喷水，木头受潮不均会起斑、变形，甚至顶坏盒盖密封。养盒慢工出细活，急不得。"
    ],
-   "source": "Smoke Dogg Cigars 博客",
-   "date": "2026-12",
-   "url": "https://www.smoke-dogg.com/blogs/news/how-to-choose-travel-humidor-for-cigars",
-   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261222-tip-04.svg"
+   "source": "PandaTaps 指南",
+   "date": "2026-07-22",
+   "url": "https://pandataps.com/cigar-humidor/guides/how-to-season-a-humidor",
+   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261223-tip-04.svg"
   },
   {
-   "id": "tip20261222-5",
-   "title": "干茄回湿要慢：先 65% 四周，再逐步升湿",
+   "id": "tip20261223-5",
+   "title": "剪茄只剪一小口：茄帽线以上下刀",
    "sub": "养茄干货",
    "body": [
-    "干掉的雪茄不能靠湿毛巾、蒸汽或直接塞进高湿柜快速救回，水分进得太快会让茄芯膨胀、茄衣开裂。更稳妥的是分阶段回湿：先密封在容器里配65%保湿包约四周，待手感恢复弹性、滚动时不再沙沙作响，再转到69%或日常存放湿度继续静置数周。",
-    "每周只检查一次并轮换位置，记录开始日期。回湿能恢复抽吸和燃烧，但长期干透流失的香气与油脂未必完全回来。"
+    "雪茄头部有一片茄帽叶把茄衣锚住，剪切的关键是只在茄帽线以上下刀，剪掉约两毫米。剪过线，锚点没了，茄衣就会在抽吸中慢慢散开；剪太少，抽吸又发紧。宁可先剪小一点，试抽后再补一薄片，也别一刀剪过头。",
+    "工具上，双刃断头台剪最通用，几乎所有尺寸与异形茄都能用，两边同时下刀不易撕茄衣；打孔剪保留茄帽完整、抽吸更集中，但不适合尖头茄，大环径上孔太小容易积焦油；V剪介于两者之间，同样只适合圆头。",
+    "下刀要快而果断，犹豫与来回锯都会压碎烟叶、撕裂茄衣；刀钝了也要及时换。剪完先空抽一口确认通畅再点火。如果茄衣已经开始散，轻拿头部、别用牙咬紧，多数还能抽完。"
    ],
-   "source": "Cigarista 养护指南",
-   "date": "2026-11-01",
-   "url": "https://cigarista.app/guides/how-to-rehydrate-cigars",
-   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261222-tip-05.svg"
+   "source": "Would Smoke Again 博客",
+   "date": "2026-09-02",
+   "url": "https://wouldsmokeagain.com/learn/how-to-cut-a-cigar/",
+   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261223-tip-05.svg"
   }
  ],
  "news": [
   {
-   "id": "news20261222-1",
-   "title": "CA 2026 年度雪茄揭晓：La Aroma de Cuba Mi Amor Churchill 以 97 分登顶",
-   "summary": "Cigar Aficionado 12月17日公布2026年度第1名，Ashton旗下、由My Father在尼加拉瓜生产的La Aroma de Cuba Mi Amor Churchill获得97分。这支7×50雪茄采用墨西哥San Andrés茄衣与尼加拉瓜烟叶，定价仅10.50美元；完整Top 25已于12月18日公布完毕，第2、3名分别为Juan Lopez Selección No. 1与Plasencia Alma del Cielo Celeste，均为96分。",
-   "source": "Cigar Aficionado",
-   "date": "2026-12-17",
-   "url": "https://www.cigaraficionado.com/top25cigar/la-aroma-de-cuba-mi-amor-churchill-2026",
-   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261222-news-01.svg",
+   "id": "news20261223-1",
+   "title": "迟到两年多：J.C. Newman The American Speaker Cannon 终于出货",
+   "summary": "J.C. Newman 全美线 The American 新增 6×60 的 Speaker Cannon，12月22日开始出货，比原计划晚了两年多。佛罗里达日晒茄衣、康州阔叶绑叶，20支装每支26美元，是该线第七个尺寸。",
    "body": [
-    "《雪茄客》（Cigar Aficionado）12月17日公布了2026年度雪茄榜单的第1名：La Aroma de Cuba Mi Amor Churchill 获得97分，登上年度榜首。这支雪茄属于 Ashton 旗下品牌，由 My Father 在尼加拉瓜生产。",
-    "获奖规格为7×50的 Churchill，采用墨西哥 San Andrés 茄衣，内芯为尼加拉瓜烟叶。更引人注意的是它的价格——建议零售价仅10.50美元，在动辄几十美元的年度榜单里显得相当亲民，也让它成为今年榜单讨论度最高的一支。",
-    "完整 Top 25 已于12月18日公布完毕：第2名是古巴的 Juan Lopez Selección No. 1，第3名是 Plasencia Alma del Cielo Celeste，两者同为96分。榜单的完整排名与品评可点左下角「查看原文」到 CA 官网查看。"
-   ]
+    "J.C. Newman 旗下全美制造线 The American 新增的 Speaker Cannon 已于12月22日开始向零售商出货。这款 6×60 的粗环径尺寸原计划早在2024年推出，实际上市比预期晚了两年多，如今成为该系列的第七个尺寸，常规生产，20支一盒，建议零售价每支26美元、整盒520美元。",
+    "配方延续 The American 的全美原料路线：茄衣是佛罗里达 Clermont 农场的日晒叶，绑叶为康州阔叶，茄芯由康州哈瓦那籽与宾州烟叶组成，全部在坦帕 El Reloj 工厂手工卷制。连包装材料也来自美国，是这条线一直强调的卖点。",
+    "Speaker Cannon 的名字取自曾任美国众议院议长的 Joe Cannon，粗环径与 Cannon（大炮）的双关也是命名的一部分。据报道，这也是最后一款带 America250 包装的新品。对喜欢美式烟叶风味、又偏好大环径的茄客来说，它是今年圣诞前值得留意的一支。"
+   ],
+   "source": "halfwheel",
+   "date": "2026-12-22",
+   "url": "https://halfwheel.com/the-american-speaker-cannon-ships-to-stores/492950/",
+   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261223-news-01.svg"
   },
   {
-   "id": "news20261222-2",
-   "title": "Vegueros 30周年纪念款哈瓦那首发：品牌史上最粗，限量1万罐",
-   "summary": "Habanos S.A.于12月18日在哈瓦那为Vegueros品牌30周年举办150人活动，并首发Especiales 30 Aniversario。该款采用与Romeo y Julieta Wide Churchill相同的Montesco规格，尺寸为5 1/8×55，是Vegueros史上最粗的雪茄；30支装铁罐限量10,000罐，建议零售价每罐576美元、单支19.20美元，全球上市时间尚未公布。",
-   "source": "Cigar Aficionado",
+   "id": "news20261223-2",
+   "title": "黑白合体：Macanudo Inspirado Paso Doble 双茄衣上市",
+   "summary": "Macanudo 把 Inspirado Black 的深色康州阔叶与 Inspirado White 的浅色厄瓜多尔康州籽茄衣编成理发店柱纹，推出 Paso Doble。6×50 Toro，每支10.29美元，只在 STG 自家线上店销售。",
+   "body": [
+    "Macanudo Inspirado 系列出了一支“黑白合体”的新品 Paso Doble，12月22日见报。它采用理发店柱式的双茄衣编织：一股是 Inspirado Black 的深色康州阔叶，另一股是 Inspirado White 的浅色厄瓜多尔康州籽茄衣，黑白交错的外观是这支茄最醒目的标志。",
+    "规格为 6×50 Toro，20支一盒，建议零售价每支10.29美元、整盒205.80美元，属常规生产，在 General Cigar Dominicana 工厂卷制。茄芯则与 Black、White 两款都不同，用的是多米尼加、墨西哥与尼加拉瓜三地烟叶，绑叶细节未公布。",
+    "销售渠道比较特殊：Paso Doble 只在母公司 Scandinavian Tobacco Group 自家的线上零售店出售，包括 Cigars International、Thompson Cigar 与 Cigora，线下实体店暂时买不到。Paso Doble 本是西班牙双人舞的名字，用在这里正对应双茄衣的搭配概念。"
+   ],
+   "source": "halfwheel",
+   "date": "2026-12-22",
+   "url": "https://halfwheel.com/?p=492927",
+   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261223-news-02.svg"
+  },
+  {
+   "id": "news20261223-3",
+   "title": "Eiroa 为西班牙市场定制 Solera，限量3000支",
+   "summary": "CLE 西班牙经销商 Montes Bros 请 Eiroa 做了一支西班牙专属款 Solera，12月15日在西班牙开售。6×54 圆形 Toro、墨西哥 San Andrés 茄衣，每支14.80欧元，限量3000支。",
+   "body": [
+    "Eiroa 为西班牙市场定制了一支专属雪茄 Solera，12月22日见报，实际已于12月15日由 CLE 在西班牙的经销商 Montes Bros 推出。起因是经销商希望有一款西班牙专属产品，双方很快定下 Toro 尺寸——Toro 在西班牙语里是公牛，与西班牙文化正好呼应。",
+    "Solera 的配方以 Eiroa First 20 Years 为基础，但改成圆形而非 Eiroa 常见的盒压形状。规格 6×54，墨西哥 San Andrés 茄衣，绑叶与茄芯均为洪都拉斯烟叶，在 Havano Cigars 工厂卷制。20支一盒，每支14.80欧元、整盒296欧元，总量限量3000支。",
+    "Solera 一词在西班牙有双重含义，既指雪莉酒的索莱拉陈酿系统，也有“老底子、根基”的意思，用在雪茄上颇有讲究。这类经销商定制款近年在欧洲市场越来越多，量小、地域属性强，出了西班牙基本买不到，收藏属性大于日常口粮。"
+   ],
+   "source": "halfwheel",
+   "date": "2026-12-22",
+   "url": "https://halfwheel.com/eiroa-solera-goes-on-sale-in-spain/492863/",
+   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261223-news-03.svg"
+  },
+  {
+   "id": "news20261223-4",
+   "title": "21支装陶瓷罐：HR Cigars 把“幸运21”推向全球",
+   "summary": "HR Cigars 的 Signature Belicoso 陶瓷罐装21支雪茄，取中国幸运数字21，罐子在中国制造、限量300个。原本面向亚洲市场，现已在瑞士、澳门开售，法国、德国随后跟进，礼品属性很强。",
+   "body": [
+    "HR Cigars 正在把它的 Signature Belicoso 陶瓷罐推向全球市场，12月21日见报。罐子里装21支雪茄，取的是21在中国文化里被视为幸运数字的寓意。陶瓷罐在中国制造，总量限量300个，此前在 InterTabac 2026 上展出过。",
+    "罐中雪茄为 5½×52 Belicoso，厄瓜多尔 Habano 2000 茄衣（深 Colorado 色），绑叶与茄芯为尼加拉瓜烟叶，在尼加拉瓜 La Corona 工厂卷制。HR 是 Heredero Robaina 的缩写，品牌由 Hirochi Robaina 创立，向祖父、古巴烟草传奇 Alejandro Robaina 致敬。",
+    "这款罐装原本先面向亚洲茄客，在亚洲反响不错后决定全球推广，目前已在瑞士开售、澳门有售，法国、德国等市场随后跟进，售价尚未公布。21支的容量既够一个人慢慢抽一个季度，也适合一群朋友一晚分完，礼品属性很强。"
+   ],
+   "source": "CigarsLover",
    "date": "2026-12-21",
-   "url": "https://www.cigaraficionado.com/article/vegueros-30th-anniversary-cigar-premieres-in-havana",
-   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261222-news-02.svg",
-   "body": [
-    "为庆祝 Vegueros 品牌成立30周年，Habanos S.A. 于12月18日在哈瓦那举办了一场150人规模的庆祝活动，并在现场首发了30周年纪念款 Especiales 30 Aniversario。",
-    "这款纪念茄采用与 Romeo y Julieta Wide Churchill 相同的 Montesco 规格，尺寸为5 1/8×55，是 Vegueros 品牌历史上环径最粗的一支雪茄。它以30支装铁罐形式发售，全球限量10,000罐，建议零售价为每罐576美元，折合单支19.20美元。",
-    "目前官方尚未公布这款纪念茄在全球各市场的具体上市时间。Vegueros 是哈瓦那雪茄中相对小众的品牌，这次30周年限量款主打粗环径与铁罐收藏包装，后续到货情况值得古巴茄玩家留意。"
-   ]
+   "url": "https://www.cigarslover.com/twenty-one-for-luck/",
+   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261223-news-04.svg"
   },
   {
-   "id": "news20261222-3",
-   "title": "2027年哈瓦那雪茄节悬了：距惯例档期不足65天，Habanos仍不确认",
-   "summary": "Halfwheel 12月21日报道，Festival del Habano惯例在2月最后一周于哈瓦那举行，但距2027年档期不足65天，Habanos S.A.仍未开放注册。针对法媒“2027年2月不会举办”的报道，Habanos回应称当前条件尚不足以确认举办，并称该报道不完全准确；2026年雪茄节此前已先延期、后取消。",
-   "source": "Halfwheel",
+   "id": "news20261223-5",
+   "title": "新品牌 CigarSmiths 首发两款：Rhumcake 与 McClane",
+   "summary": "新品牌 CigarSmiths 12月22日正式发布，首发 Rhumcake 与 McClane 两款洪都拉斯雪茄，各限量5000支，主打小批量、单尺寸、每月推一到两款新品的限量模式，后续每月持续上新。",
+   "body": [
+    "一个新品牌 CigarSmiths 在12月22日正式亮相，首发两款雪茄 Rhumcake 与 McClane。品牌走的是小批量定制路线：大多数产品只做一个尺寸、一个批次，单款产量预计在5000到10000支之间，计划每月推出一到两款新品，轮换不同烟叶与风格。",
+    "Rhumcake 是第一款，洪都拉斯 Corojo 茄衣配洪都拉斯阔叶绑叶，品牌形容其风味像朗姆酒浸蛋糕，带红糖、烤坚果、雪松与一点香料感，5支一包，每支12美元。McClane 则是为节日季做的洪都拉斯 Salomon 异形茄，Habano Oscuro 茄衣、洪都拉斯 Corojo 绑叶，10支一盒，每支18美元，包装致敬某部经典电影角色。",
+    "两款都在洪都拉斯卷制，各限量5000支，现已开始分销。小批量、快轮换的模式在精品雪茄圈不算新鲜，考验的是持续出新品的质量与渠道。品牌刚起步，口碑如何还要看首批茄客的实际反馈。"
+   ],
+   "source": "Cigar Coop",
+   "date": "2026-12-22",
+   "url": "https://cigar-coop.com/2026/12/cigarsmiths-launches-with-two-releases-cigar-news.html",
+   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261223-news-05.svg"
+  },
+  {
+   "id": "news20261223-6",
+   "title": "Lure Corojo Oscuro 新增 Churchill，仅700支店家限定",
+   "summary": "Lure Cigars 为新泽西 Cigar Social 做了一支限定款 Corojo Oscuro The Lox，7×48 Churchill，全尼加拉瓜烟叶，每支18美元，总量仅70捆、700支，12月18日已在店内发售。",
+   "body": [
+    "Lure Cigars 的 Corojo Oscuro 系列新增一支零售商限定款 The Lox，12月21日见报，是为新泽西的 Cigar Social 专做的。规格为 7×48 Churchill，配方在 Corojo Oscuro 原有基础上微调，全部使用尼加拉瓜烟叶，在尼加拉瓜 La Tabacaria 工厂卷制。",
+    "The Lox 每支建议零售价18美元，10支一捆，总产量只有70捆、700支，12月18日已在 Cigar Social 店内发售。这种几百支量级的店家限定在美国精品圈很常见，基本靠熟客与社群传播，卖完即止，不会补货。",
+    "Lure 近期动作不少：本月早些时候其限量系列 The Last Cast III 也刚出货，Corojo Oscuro 则在逐步扩充尺寸。对不在新泽西的茄客来说，The Lox 大概率只能在二手或代购渠道碰运气，溢价情况要自己掂量。"
+   ],
+   "source": "halfwheel",
    "date": "2026-12-21",
-   "url": "https://halfwheel.com/two-months-out-habanos-wont-say-if-festival-del-habano-xxvii-will-happen/",
-   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261222-news-03.svg",
-   "body": [
-    "每年2月最后一周在哈瓦那举行的哈瓦那雪茄节（Festival del Habano），是古巴雪茄一年一度的重头戏。但 Halfwheel 12月21日报道称，距离2027年的惯例档期已不足65天，Habanos S.A. 至今仍未开放注册，雪茄节能否如期举办成了悬念。",
-    "此前有法国媒体报道称2027年2月不会举办雪茄节。对此 Habanos 回应表示，当前条件尚不足以确认举办，同时称该报道「不完全准确」，既没有确认档期，也没有正式宣布取消。",
-    "值得注意的是，2026年雪茄节此前已经历了先延期、后取消的波折。如果2027年再次落空，将是连续两年无雪茄节，对古巴雪茄的新品发布节奏和经销商活动都会产生影响。后续官方消息我们会继续跟进。"
-   ]
+   "url": "https://halfwheel.com/lure-cigars-releases-corojo-oscuro-the-lox-as-cigar-social-exclusive/492833/",
+   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261223-news-06.svg"
   },
   {
-   "id": "news20261222-4",
-   "title": "Cohiba大使Sean Williams将离开STG，任职近十年",
-   "summary": "斯堪的纳维亚烟草集团STG宣布，旗下非古巴Cohiba及国际市场Silencio品牌大使Sean Williams将于2027年1月8日离职，结束近十年任期。Williams于2017年5月加入，此前创办尼加拉瓜品牌El Primer Mundo；Halfwheel注意到近期有公司申请“S. Williams Ltd”雪茄相关商标，但其下一步计划尚未公布。",
-   "source": "Halfwheel",
-   "date": "2026-12-18",
-   "url": "https://halfwheel.com/sean-williams-cohiba-ambassador-leaving-stg/",
-   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261222-news-04.svg",
+   "id": "news20261223-7",
+   "title": "El Septimo 进军配件：Presidential 雪茄柜明年2月出货",
+   "summary": "El Septimo 宣布进军高端雪茄配件，首发 Presidential Grand Humidor 与配件柜，西班牙雪松内衬、六种颜色、美国制造、按单定制，2027年2月出货，价格未公布，现已接受预订。",
    "body": [
-    "斯堪的纳维亚烟草集团（STG）宣布，旗下非古巴 Cohiba 以及国际市场 Silencio 品牌的品牌大使 Sean Williams 将于2027年1月8日离职，结束近十年的任期。",
-    "Williams 于2017年5月加入 STG，在此之前他曾创办尼加拉瓜雪茄品牌 El Primer Mundo。在 STG 期间，他长期担任非古巴 Cohiba 的门面人物，频繁出现在品牌活动与零售商培训中。",
-    "Halfwheel 注意到，近期有公司申请了「S. Williams Ltd」相关的雪茄商标，这被外界解读为他可能自立门户的信号，但 Williams 本人的下一步计划尚未公布。"
-   ]
-  },
-  {
-   "id": "news20261222-5",
-   "title": "“超级厄尔尼诺”重创厄瓜多尔茄衣：种植者估计减产50%至70%",
-   "summary": "法媒L’Amateur de Cigare 12月17日实地报道称，厄瓜多尔2026年茄衣收成遭异常降雨重创，种植者估计全国损失达50%至70%。洛斯里奥斯省Quevedo一带部分农场今年降雨达4,000毫米，远高于2025年的1,750毫米，Connecticut、Sumatra与Habano三种茄衣均受损；大厂库存较深，但中小厂商已感受到供应收紧。",
-   "source": "The Cigar Dispatch（引述 L'Amateur de Cigare）",
-   "date": "2026-12-19",
-   "url": "https://thecigardispatch.com/article/NMETZ2l_69V6VdfR2CJ7eiaGBeP1oPphKKrUZKtBze4",
-   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261222-news-05.svg",
-   "body": [
-    "法国雪茄媒体 L'Amateur de Cigare 12月17日发表实地报道称，受「超级厄尔尼诺」带来的异常降雨影响，厄瓜多尔2026年的茄衣收成遭到重创，种植者估计全国损失高达50%至70%。",
-    "报道提到，洛斯里奥斯省 Quevedo 一带的部分农场今年降雨量达到4,000毫米，远高于2025年的1,750毫米。Connecticut、Sumatra 与 Habano 三种主力茄衣均有受损，而厄瓜多尔正是全球众多品牌茄衣的重要产地。",
-    "目前大型厂商凭借较深的库存还能缓冲，但中小厂商已经感受到供应收紧。如果减产属实，未来一到两年采用厄瓜多尔茄衣的产品可能面临成本上涨甚至配方调整，值得持续关注。"
-   ]
-  },
-  {
-   "id": "news20261222-6",
-   "title": "Davidoff美国公司换帅：Davide Moro出任总经理兼总裁",
-   "summary": "Cigar Aficionado 12月17日报道，Davide Moro已出任Davidoff of Geneva USA总经理兼总裁，并于12月7日正式上任，接替9月离职的Emanuele Uccellini。Moro拥有约30年高管经验，最近担任大型雪茄零售商JR Cigars首席执行官，此前还曾任Nespresso USA首席营销官，并在雀巢担任多个职位。",
-   "source": "Cigar Aficionado",
+    "以高端雪茄闻名的 El Septimo 宣布把业务扩展到雪茄配件，12月17日见报。首发产品是 Presidential 系列的两件家具级产品：Grand Humidor 大雪茄柜与 Luxury Accessory Cabinet 配件柜，定位雪茄精品店、私人住宅、行政办公室与高端雪茄吧。",
+    "两件产品采用西班牙雪松内衬、玻璃门与内部照明展示层，设计走欧洲家具的建筑感路线，但在美国制造组装。提供帝国白、玛瑙黑、皇家海军蓝、祖母绿、地中海蓝绿与波尔多红六种颜色，并采用按单定制的模式，可按客户空间与偏好调整。价格尚未公布，2027年2月开始出货，现已接受预订。",
+    "这被品牌称为全球增长战略的“第二章”：2027年内还将推出雪茄剪、打火机，以及2025年拿到专利的制冷雪茄烟灰缸。雪茄品牌跨界做柜子与配件，成败往往不在产品本身，而在渠道与售后，值得继续观察。"
+   ],
+   "source": "halfwheel",
    "date": "2026-12-17",
-   "url": "https://www.cigaraficionado.com/article/davide-moro-named-new-president-of-davidoff-of-geneva-usa",
-   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261222-news-06.svg",
-   "body": [
-    "《雪茄客》12月17日报道，Davide Moro 已出任 Davidoff of Geneva USA 总经理兼总裁，并已于12月7日正式上任，接替今年9月离职的 Emanuele Uccellini。",
-    "Moro 拥有约30年的高管经验，最近一个职位是大型雪茄零售商 JR Cigars 的首席执行官；在此之前，他还曾担任 Nespresso USA 首席营销官，并在雀巢集团担任过多个职位，横跨快消与零售两个领域。",
-    "Davidoff 美国公司是品牌全球业务的重要一环，此次换帅由零售端出身的高管接掌，外界普遍关注他上任后在美国市场的渠道与品牌策略会有哪些调整。"
-   ]
+   "url": "https://halfwheel.com/el-septimo-announces-presidential-collection-of-accessories/",
+   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261223-news-07.svg"
   },
   {
-   "id": "news20261222-7",
-   "title": "Principle Time to Burn: Codex定档元旦首尔首发，每支带真古董表盘",
-   "summary": "Principle Cigars宣布限量款Time to Burn: Codex将于2027年1月1日零点在韩国首尔Oscuro Cave首发。这是该系列第三作，6 1/2×52 Toro由多米尼加Casa Carrillo生产，采用厄瓜多尔Habano茄衣；每支雪茄标上都嵌有真实旧表盘，年代多为20世纪60至70年代。限量1,000盒、每盒10支，单支25美元。",
-   "source": "Halfwheel",
-   "date": "2026-12-21",
-   "url": "https://halfwheel.com/priinciple-cigars-ringing-in-2027-with-time-to-burn-codex/492808/",
-   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261222-news-07.svg",
+   "id": "news20261223-8",
+   "title": "Paul Garmirian 35周年新增 Short Robusto，20美元一支",
+   "summary": "PG Gourmet Series 35周年系列新增第三个尺寸 Short Robusto，4½×52，厄瓜多尔 Habano 茄衣配多米尼加绑芯，每支20美元、25支一盒，常规生产，12月已开始出货。",
    "body": [
-    "Principle Cigars 宣布，限量款 Time to Burn: Codex 将于2027年1月1日零点在韩国首尔的 Oscuro Cave 首发，用跨年时刻为这款以时间为主题的作品揭幕。这是 Time to Burn 系列的第三作。",
-    "该款为6 1/2×52的 Toro 规格，由多米尼加的 Casa Carrillo 生产，采用厄瓜多尔 Habano 茄衣。最大的噱头在茄标上：每支雪茄的标上都嵌有一枚真实的旧表盘，年代多为20世纪60至70年代，每一支都不尽相同。",
-    "Time to Burn: Codex 限量1,000盒、每盒10支，建议零售价单支25美元。把真古董表盘做进茄标，收藏属性拉满，预计会是2027年初限量茄里话题度较高的一款。"
-   ]
-  },
-  {
-   "id": "news20261222-8",
-   "title": "Boveda宣布2027年涨价：60克保湿包小幅上调",
-   "summary": "Halfwheel 12月17日报道，保湿包品牌Boveda将从2027年1月1日起上调标准60克保湿包价格，单包由5.25美元涨至5.35美元，12包与20包装分别涨至61.49美元和96.99美元，涨幅约1.9%至3.2%。小规格便携包与320克大包不在此次调价范围内，报道同时指出更多雪茄公司预计在2027年初调价。",
-   "source": "Halfwheel",
+    "Paul Garmirian 的 PG Gourmet Series 35周年系列新增了第三个尺寸 Short Robusto，12月17日见报，12月已开始向美国授权经销商出货。规格 4½×52，是 Garmirian 本人偏爱的尺寸，该品牌此前的20、25、30周年系列也都做过这个尺寸。",
+    "配方与系列其他尺寸一致：厄瓜多尔 Habano 茄衣，多米尼加绑叶与茄芯，在多米尼加 O.K. Cigars 工厂卷制。每支建议零售价20美元，25支一盒500美元，属常规生产而非限量。加上新尺寸后，35周年系列共三个规格：Connoisseur 6×52、Super Robusto 5×54 与 Short Robusto。",
+    "35周年系列去年推出，纪念 PG 品牌创立35年。创始人形容这款配方是品牌做过“最烈的温和茄，或最温和的烈茄”。短粗的 Short Robusto 抽吸时间更短，适合想尝这个系列又不想花一整个晚上的茄客。"
+   ],
+   "source": "halfwheel",
    "date": "2026-12-17",
-   "url": "https://halfwheel.com/boveda-increasing-some-prices-for-2027/492527/",
-   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261222-news-08.svg",
-   "body": [
-    "Halfwheel 12月17日报道，保湿包品牌 Boveda 将从2027年1月1日起上调其标准60克保湿包的价格。单包售价由5.25美元涨至5.35美元，12包与20包装分别涨至61.49美元和96.99美元，涨幅约在1.9%至3.2%之间。",
-    "此次调价只针对最常用的60克规格，小规格便携包与320克大包不在调整范围内。Boveda 是全球雪茄养护最常用的双向保湿包品牌，这次小幅涨价对终端用户影响有限，但对经销商和整盒采购的用户会略有感知。",
-    "报道同时指出，更多雪茄公司预计会在2027年初陆续调价。考虑到近年来烟叶与人工成本的压力，明年雪茄及周边用品的价格走向值得留意。"
-   ]
+   "url": "https://halfwheel.com/paul-garmirian-35th-anniversary-short-robusto-goes-on-sale/",
+   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261223-news-08.svg"
   },
   {
-   "id": "news20261222-9",
-   "title": "Aganorsa将把活动用单叶Fumas上架零售，10支装19.99美元",
-   "summary": "Aganorsa Leaf宣布，原本只在品牌活动中用于品鉴单种烟叶的Fumas将于2027年第一季度正式零售。产品分为Jalapa产Corojo 99与Estelí产Criollo 98两款，均为4 1/2×32手工粗卷、无茄衣与茄帽，10支装售价19.99美元。消费者可借此直接比较两种尼加拉瓜核心烟叶的风味差异，每支可抽约15至20分钟。",
-   "source": "Halfwheel",
-   "date": "2026-12-15",
-   "url": "https://halfwheel.com/aganorsa-leaf-fumas-coming-in-q1-2027/492399/",
-   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261222-news-09.svg",
+   "id": "news20261223-9",
+   "title": "Pangea Friends Edition No.1：五支装，两支自留三支分享",
+   "summary": "今年1月才出道的 Pangea 推出 Friends Edition No.1，5×50 Robusto，麻布五支装47美元，概念是“两支给你、三支分享”，与 Principle 创始人合作调配，只在品牌官网销售。",
    "body": [
-    "Aganorsa Leaf 宣布，原本只在品牌活动中用于品鉴单种烟叶的 Fumas，将于2027年第一季度正式上架零售，让普通消费者也能买到这种「烟叶品鉴」产品。",
-    "首批共两款：Jalapa 产区的 Corojo 99 与 Estelí 产区的 Criollo 98。两者均为4 1/2×32的手工粗卷，没有茄衣也没有茄帽，10支装售价19.99美元，每支可抽约15至20分钟。",
-    "Fumas 的玩法很直接：抛开配方与茄衣的影响，让抽吸者直接比较两种尼加拉瓜核心烟叶本身的风味差异。对想了解烟叶产区与品种区别的玩家来说，这是一种便宜又直观的学习方式。"
-   ]
+    "Pangea Cigars 推出新品 Friends Edition No.1，12月16日见报。品牌今年1月才以 Blend No.8、Blend No.12 等三款产品出道，这支新品是为答谢一路支持的老客户而做，包装概念很直白：五支一包，“两支自留、三支分享”，鼓励买家把雪茄分给朋友。",
+    "规格为 5×50 Robusto，厄瓜多尔 Habano 2000 茄衣，多米尼加 San Vicente 绑叶，多米尼加茄芯，在多米尼加 Tabacalera El Puente 工厂卷制。配方与 Principle Cigars 创始人 Darren Cioffi 合作开发，品牌定位中等浓度。麻布包装仿照烟叶打包的麻包，五支装建议零售价47美元，折合每支9.40美元。",
+    "Friends Edition No.1 只在 Pangea 官网销售，产量未公布。小品牌用分享概念做节日季产品，价格也压在10美元以内，走的是拉新与社群传播路线。实际风味如何，还要等首批买家反馈。"
+   ],
+   "source": "Cigar Journal",
+   "date": "2026-12-16",
+   "url": "https://www.cigarjournal.com/pangea-cigars-introduces-friends-edition-no-1/",
+   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261223-news-09.svg"
   },
   {
-   "id": "news20261222-10",
-   "title": "Sinistro No Entiendo双配方到店：Corojo与Maduro各限量250盒",
-   "summary": "Sinistro在2026年PCA展会发布的No Entiendo已开始抵达零售店。该系列包含墨西哥San Andrés Maduro茄衣与多米尼加Corojo茄衣两种配方，均为6×56 Toro Gordo，由多米尼加Tabacalera El Artista生产。每种配方官方产量为250盒、每盒9支，整盒售价约116美元，折合单支12.89美元；品牌核心线Mr. Black Gold近期也已发货。",
-   "source": "Halfwheel",
-   "date": "2026-12-19",
-   "url": "https://halfwheel.com/sinistros-no-entiendo-arriving-at-stores/",
-   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261222-news-10.svg",
+   "id": "news20261223-10",
+   "title": "Quality Importers 羊年配件四件套开始出货",
+   "summary": "Quality Importers 的2027羊年系列四件配件开始出货：桌面雪茄盒、五支旅行盒、Palió 双焰打火机与 Xikar Xi1 雪茄剪，带金色羊年图案，单件35.99至69.99美元，生肖图案为金色。",
    "body": [
-    "Sinistro 在2026年 PCA 展会上发布的 No Entiendo 系列已开始抵达零售店。该系列一次推出两种配方：一款采用墨西哥 San Andrés Maduro 茄衣，另一款采用多米尼加 Corojo 茄衣。",
-    "两种配方均为6×56的 Toro Gordo 规格，由多米尼加的 Tabacalera El Artista 工厂生产。每种配方的官方产量都是250盒、每盒9支，整盒售价约116美元，折合单支12.89美元。",
-    "与此同时，品牌的核心产品线 Mr. Black Gold 近期也已发货。No Entiendo 双配方同规格对照的设定，方便玩家直观感受 Maduro 与 Corojo 两种茄衣带来的风味差别。"
-   ]
+    "Quality Importers 的2027羊年（Year of the Goat）配件系列已开始出货，12月16日见报。该系列10月在 TAA 展会上首秀，赶在2027年2月6日农历新年前上市，四件产品都带金色羊年图案，分别单独销售。",
+    "四件套包括：Humidor Supreme Traveler 20 桌面雪茄盒，可放20至30支、带加湿器，54.99美元；Cigar Caddy 五支旅行盒，防水气密，35.99美元；Palió Pro Antares 双焰打火机，54.99美元；Xikar Xi1 Perfect Cut 雪茄剪，69.99美元。四件全买合计215.96美元。",
+    "Quality Importers 旗下有 Xikar、Palió 等配件品牌，每年都做生肖系列，今年多数单品价格还比去年的马年系列略低。产量与是否限量未公布。生肖配件在华人茄客里一直有市场，羊年款的图案设计与做工，值得上手实物再判断。"
+   ],
+   "source": "Cigar Coop",
+   "date": "2026-12-16",
+   "url": "https://cigar-coop.com/2026/12/quality-importers-shipping-year-of-the-goat-collection.html",
+   "image": "https://cdn.jsdelivr.net/gh/7tvkzktrzp-sketch/cigar-price-data@main/images/20261223-news-10.svg"
   }
  ]
 }
